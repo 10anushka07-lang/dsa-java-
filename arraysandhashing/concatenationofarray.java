@@ -1,4 +1,4 @@
-class Solution {
+class Solution1 {
     public int[] getConcatenation(int[] nums) {
         // array[1,2,3](given) n=3
         //ans   ans[i]==nums[i]
